@@ -100,6 +100,12 @@ body{
 */
 .site-nav a{
  /* add properties here */
+ color: var(--white);
+ --text-decoration: none;
+ padding: 12px;
+ display: inline-block;
+ border-radius: 4px;
+ transition: 0.2s;
 }
 /* TODO (CSS #2): Hover effect
  Target: .site-nav a:hover
@@ -110,6 +116,7 @@ body{
 */
 .site-nav a:hover{
  /* add properties here */
+ background-color: var(--accent);
 }
 /* TODO (CSS #3): Active link highlight
  Target: .site-nav a.active
@@ -123,6 +130,7 @@ body{
 */
 .site-nav a.active{
  /* add properties here */
+ background-color: var(--accent);
 }
 /* Two-column layout (Flexbox)
  You may keep this as-is or modify later in the Design Studio.
@@ -148,6 +156,10 @@ body{
 */
 .sidebar{
  /* add properties here */
+ background: var(--white);
+ padding: 12px;
+ border: 1px solid var(--border);
+ border-radius: 8px;
 }
 /* TODO (CSS #5): Card styling (Box Model)
  Target: .card
@@ -163,6 +175,11 @@ body{
 */
 .card{
  /* add properties here */
+ background: var(--white);
+ padding: 14px;
+ margin-bottom: 12px;
+ border: 1px solid var(--border);
+ border-radius: 8px;
 }
 /* TODO (CSS #6): Meta line
  Target: .meta
@@ -174,6 +191,9 @@ body{
 */
 .meta{
  /* add properties here */
+ font-size: 0.85rem;
+ color: #666;
+ margin-bottom: 6px;
 }
 /* TODO (CSS #7): Tag “pill” styling
  Target: .tag
@@ -190,6 +210,11 @@ body{
 */
 .tag{
  /* add properties here */
+ display: inline-block;
+ padding: 4px 10px;
+ margin: 0.85rem;
+ border: 1px solid var(--border);
+ border-radius: 999px;
 }
 /* TODO (CSS #8): Video container
  Target: .video-wrap
@@ -202,6 +227,10 @@ body{
 */
 .video-wrap{
  /* add properties here */
+ border: 1px solid var(--border);
+ border-radius: 8px;
+ overflow: hidden;
+ background: #000;
 }
 .video-wrap iframe{
  width:100%;
@@ -233,6 +262,9 @@ body{
 */
 .notice{
  /* add properties here */
+ border: 1px dashed #bbb;
+ padding: 10px;
+ border-radius: 8px;
 }
 /* Footer
  You can adjust padding and color, but keep it readable. */
